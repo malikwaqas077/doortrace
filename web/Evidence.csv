@@ -1,0 +1,5 @@
+reference,fire,max_db,leaves,max_width_mm,max_height_mm,hardware
+EXAMPLE-01,FD30,35,1,1000,2200,Lever
+EXAMPLE-02,FD60,38,1,1000,2200,Lever
+EXAMPLE-03,FD60,35,1,950,2100,Access
+EXAMPLE-04,FD30,38,2,1900,2200,Lever

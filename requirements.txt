@@ -1,3 +1,11 @@
-streamlit==1.68.0
-scikit-learn==1.9.1
-pandas==3.1.2
+fastapi>=0.115,<1
+uvicorn
+python-multipart
+pydantic>=2
+pypdfium2
+pdfplumber
+rapidocr-onnxruntime==1.4.4
+pillow
+reportlab
+scikit-learn
+httpx

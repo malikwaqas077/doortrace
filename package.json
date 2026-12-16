@@ -1,0 +1,1 @@
+{"name":"doortrace","private":true,"type":"module","scripts":{"build":"esbuild desk.js --bundle --minify --outfile=web/desk.js","test":"node --test logic.test.js"},"dependencies":{"esbuild":"^0.28.2","jspdf":"^4.2.1","lucide":"^1.93.0"}}

@@ -1,0 +1,14 @@
+[Unit]
+Description=DoorTrace drawing and quote workspace
+[Service]
+WorkingDirectory=%h/doortrace
+ExecStart=%h/doortrace/.venv/bin/uvicorn server:app --host 127.0.0.1 --port 8517 --limit-concurrency 24
+Restart=on-failure
+NoNewPrivileges=true
+MemoryMax=1800M
+CPUQuota=200%
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+[Install]
+WantedBy=default.target

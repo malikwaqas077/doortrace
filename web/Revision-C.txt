@@ -1,0 +1,8 @@
+D01 | FD30 | 32 dB | oak veneer | lever
+D02 | FD30 | 35 dB | white paint | lever
+D03 | FD60 | 38 dB | walnut | lever
+D04 | FD30 | 35 dB | oak veneer | lever
+D05 | FD30 | 32 dB | oak veneer | lever
+D06 | FD30 | 35 dB | white paint | lever
+D07 | FD60 | 32 dB | walnut | access
+D08 | FD30 | 38 dB | oak veneer | lever
