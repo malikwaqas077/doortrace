@@ -19,3 +19,11 @@ class Review(unittest.TestCase):
         self.assertFalse(app.warning)
         app.checkbox[0].check().run()
         self.assertEqual(app.metric[2].value,'£2,939')
+    def test_revision(self):
+        app=AppTest.from_file('app.py').run()
+        app.button[1].click().run()
+        self.assertFalse(app.exception)
+        self.assertEqual(app.metric[2].value,'£2,939')
+        app.checkbox[0].check().run()
+        app.text_area[0].set_value(SCHEDULE.replace(' | 2',' | 3')).run()
+        self.assertFalse(app.checkbox[0].value)
